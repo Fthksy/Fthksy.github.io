@@ -1,0 +1,11 @@
+:root{--navy:#0b2230;--yellow:#f6c700;--red:#e0303c;--foam:#eef4f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--navy);color:var(--foam);font:17px/1.6 system-ui,"Segoe UI",sans-serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem}
+header{display:flex;align-items:center;gap:1rem;margin-bottom:2rem}
+header img{width:72px;height:72px;border-radius:50%}
+h1{margin:0;font-size:2rem;line-height:1.1}
+h1 .vs{color:var(--yellow)}
+h2{font-size:1.15rem;margin:2rem 0 .5rem;color:var(--yellow)}
+a{color:var(--yellow)}
+footer{margin-top:3rem;font-size:.9rem;opacity:.7}
