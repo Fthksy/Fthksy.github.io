@@ -9,3 +9,4 @@ h1 .vs{color:var(--yellow)}
 h2{font-size:1.15rem;margin:2rem 0 .5rem;color:var(--yellow)}
 a{color:var(--yellow)}
 footer{margin-top:3rem;font-size:.9rem;opacity:.7}
+.watch{display:inline-block;background:#ff0033;color:#fff;font-weight:700;text-decoration:none;padding:.6rem 1.1rem;border-radius:6px}
